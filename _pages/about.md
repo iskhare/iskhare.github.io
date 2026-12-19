@@ -37,8 +37,8 @@ Research Publications
   <img src="/images/ncm-hero.png" alt="Next-Concept Modeling" class="publication-image" style="object-fit: fill;">
   <div class="publication-content">
     <a href="https://hazyresearch.stanford.edu/blog/2026-10-12-ncm"><strong>Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation</strong></a><br>
-    <span class="publication-authors">Hermann Kumbong<sup>*</sup>, <strong>Ishan S. Khare</strong><sup>*</sup>, Iddah Mlauzi, Andrew Woen, Charles Ding, E. Kelly Buchanan, Simran Arora<sup>†</sup>, Azalia Mirhoseini<sup>†</sup>, and Christopher Ré<sup>†</sup>. <em>Under Review</em>, 2026.<br><sup>*</sup> Co-first author. <sup>†</sup> Equal advising.</span>
-    <span class="publication-links"><a href="https://arxiv.org/abs/2610.14162">paper</a> | <a href="https://hazyresearch.stanford.edu/blog/2026-10-12-ncm">blog1</a> | <a href="https://scalingintelligence.stanford.edu/blogs/ncm/">blog2</a> | <a href="https://github.com/HazyResearch/ncm">code</a></span>
+    <span class="publication-authors">Hermann Kumbong<sup>*</sup>, <strong>Ishan S. Khare</strong><sup>*</sup>, Iddah Mlauzi, Andrew Woen, Charles Ding, E. Kelly Buchanan, Simran Arora<sup>†</sup>, Azalia Mirhoseini<sup>†</sup>, and Christopher Ré<sup>†</sup>. <em>International Conference on Learning Representations (ICLR)</em>, 2027.<br><sup>*</sup> Co-first author. <sup>†</sup> Equal advising.</span>
+    <span class="publication-links"><a href="https://arxiv.org/pdf/2610.14162">paper</a> | <a href="https://hazyresearch.stanford.edu/blog/2026-10-12-ncm">blog1</a> | <a href="https://scalingintelligence.stanford.edu/blogs/ncm/">blog2</a> | <a href="https://github.com/HazyResearch/ncm">code</a></span>
   </div>
 </div>
 
@@ -46,7 +46,7 @@ Research Publications
   <img src="/images/turbo-dllm.jpg" alt="Turbo dLLM" class="publication-image">
   <div class="publication-content">
     <a href="https://scalingintelligence.stanford.edu/Turbo-dLLM"><strong>Block Parallelism for Efficient Distributed Long-Context Diffusion Language Model Training</strong></a><br>
-    <span class="publication-authors">Tarun Suresh*, Pranshu Chaturvedi*, Hangoo Kang*, Parth Shroff, <strong>Ishan S. Khare</strong>, Hermann Kumbong, Azalia Mirhoseini. <em>NeurIPS Diffusion Language Models (DiffuLM) and Long Context Foundation Models (LCFM) Workshops</em>, 2026.</span>
+    <span class="publication-authors">Tarun Suresh*, Pranshu Chaturvedi*, Hangoo Kang*, Parth Shroff, <strong>Ishan S. Khare</strong>, Hermann Kumbong, Azalia Mirhoseini. <em>International Conference on Learning Representations (ICLR)</em>, 2027.</span>
     <span class="publication-links"><a href="https://arxiv.org/pdf/2609.19242">paper</a> | <a href="https://scalingintelligence.stanford.edu/Turbo-dLLM">blog</a> | <a href="https://github.com/ScalingIntelligence/Turbo-dLLM">code</a></span>
   </div>
 </div>
